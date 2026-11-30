@@ -1,5 +1,72 @@
 [
   {
+    "id": "46492022211-1",
+    "folder": "2026-11-30_191049_run46492022211-1",
+    "date": "2026-11-30T19:10:49.867739803Z",
+    "trigger": "schedule",
+    "scenario": "none",
+    "branch": "main",
+    "pr": null,
+    "sha": "e97cd47",
+    "runUrl": "https://github.com/SamikshaPatel/ci-quality-gates/actions/runs/46492022211",
+    "verdict": "PASSED",
+    "reason": null,
+    "owner": null,
+    "classification": null,
+    "scope": "full",
+    "allure": true,
+    "stage": null,
+    "durationSec": 109,
+    "quarantineSize": 0,
+    "quarantinedThisRun": 0,
+    "gates": {
+      "smoke": {
+        "verdict": "PASS",
+        "attempt": 1,
+        "executed": 5,
+        "passed": 5,
+        "flaky": 0,
+        "passRate": 100.0,
+        "flakeRate": 0.0,
+        "passRateThreshold": 100.0,
+        "maxFlakeRate": null
+      },
+      "contract": {
+        "verdict": "PASS",
+        "attempt": 1,
+        "executed": 4,
+        "passed": 4,
+        "flaky": 0,
+        "passRate": 100.0,
+        "flakeRate": 0.0,
+        "passRateThreshold": 100.0,
+        "maxFlakeRate": null
+      },
+      "critical": {
+        "verdict": "PASS",
+        "attempt": 1,
+        "executed": 9,
+        "passed": 9,
+        "flaky": 0,
+        "passRate": 100.0,
+        "flakeRate": 0.0,
+        "passRateThreshold": 100.0,
+        "maxFlakeRate": null
+      },
+      "regression": {
+        "verdict": "PASS",
+        "attempt": 1,
+        "executed": 11,
+        "passed": 11,
+        "flaky": 0,
+        "passRate": 100.0,
+        "flakeRate": 0.0,
+        "passRateThreshold": 80.0,
+        "maxFlakeRate": 20.0
+      }
+    }
+  },
+  {
     "id": "46278889345-1",
     "folder": "2026-11-29_153330_run46278889345-1",
     "date": "2026-11-29T15:33:30.223293429Z",
@@ -1960,7 +2027,7 @@
     "owner": null,
     "classification": null,
     "scope": "full",
-    "allure": true,
+    "allure": false,
     "performance": null,
     "stage": null,
     "durationSec": 109,
