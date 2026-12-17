@@ -1,5 +1,72 @@
 [
   {
+    "id": "50059724571-1",
+    "folder": "2026-12-17_130801_run50059724571-1",
+    "date": "2026-12-17T13:08:01.280552080Z",
+    "trigger": "pull_request",
+    "scenario": "none",
+    "branch": "dependabot/github_actions/actions-f749b7203e",
+    "pr": "22",
+    "sha": "7137974",
+    "runUrl": "https://github.com/SamikshaPatel/ci-quality-gates/actions/runs/50059724571",
+    "verdict": "PASSED",
+    "reason": null,
+    "owner": null,
+    "classification": null,
+    "scope": "full",
+    "allure": true,
+    "stage": null,
+    "durationSec": 120,
+    "quarantineSize": 0,
+    "quarantinedThisRun": 0,
+    "gates": {
+      "smoke": {
+        "verdict": "PASS",
+        "attempt": 1,
+        "executed": 5,
+        "passed": 5,
+        "flaky": 0,
+        "passRate": 100.0,
+        "flakeRate": 0.0,
+        "passRateThreshold": 100.0,
+        "maxFlakeRate": null
+      },
+      "contract": {
+        "verdict": "PASS",
+        "attempt": 1,
+        "executed": 4,
+        "passed": 4,
+        "flaky": 0,
+        "passRate": 100.0,
+        "flakeRate": 0.0,
+        "passRateThreshold": 100.0,
+        "maxFlakeRate": null
+      },
+      "critical": {
+        "verdict": "PASS",
+        "attempt": 1,
+        "executed": 9,
+        "passed": 9,
+        "flaky": 0,
+        "passRate": 100.0,
+        "flakeRate": 0.0,
+        "passRateThreshold": 100.0,
+        "maxFlakeRate": null
+      },
+      "regression": {
+        "verdict": "PASS",
+        "attempt": 1,
+        "executed": 11,
+        "passed": 11,
+        "flaky": 0,
+        "passRate": 100.0,
+        "flakeRate": 0.0,
+        "passRateThreshold": 80.0,
+        "maxFlakeRate": 20.0
+      }
+    }
+  },
+  {
     "id": "50058571854-1",
     "folder": "2026-12-17_130159_run50058571854-1",
     "date": "2026-12-17T13:01:59.764357630Z",
@@ -1957,7 +2024,7 @@
     "owner": null,
     "classification": null,
     "scope": "full",
-    "allure": true,
+    "allure": false,
     "stage": null,
     "durationSec": 159,
     "quarantineSize": 0,
